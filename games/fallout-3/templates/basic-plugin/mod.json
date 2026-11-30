@@ -1,0 +1,9 @@
+{
+  "name": "MyFallout3Mod",
+  "game": "fallout-3",
+  "author": "",
+  "version": "0.1.0",
+  "description": "",
+  "plugin": "Data/MyFallout3Mod.esp",
+  "masters": ["Fallout3.esm"]
+}

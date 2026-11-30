@@ -1,0 +1,11 @@
+{
+  "name": "MyOblivionRemasteredMod",
+  "game": "oblivion-remastered",
+  "gameVersion": "",
+  "modType": "plugin",
+  "author": "",
+  "version": "0.1.0",
+  "description": "",
+  "plugin": "Data/MyOblivionRemasteredMod.esp",
+  "notes": "Confirm supported formats and deploy paths for your remaster patch before shipping."
+}

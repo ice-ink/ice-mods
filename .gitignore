@@ -1,0 +1,52 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Bethesda editor / xEdit backups and noise
+*.bak
+*.bak2
+*.tmp
+*.temp
+*.autosave
+*.fud
+*.fud2
+TESConstructionSet.ini.bak
+CreationKit.ini.bak
+GECKCustom.ini.bak
+
+# Crash / log dumps often generated next to tools
+*.dmp
+*.mdmp
+CrashFixes.log
+EditorWarnings.txt
+
+# Do not commit full game Data trees by accident
+**/_game_data/
+**/GameData/
+
+# Compiled script caches (source .psc / .src stays)
+*.pex
+*.sco
+
+# Large loose BSA/BA2 dumps unless intentionally added
+*.bsa
+*.ba2
+
+# Keep intentional plugin binaries if you choose to commit them;
+# ignore common backup plugin copies from xEdit/CK
+*.esp.bak
+*.esm.bak
+*.esl.bak

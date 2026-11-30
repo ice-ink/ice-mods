@@ -1,0 +1,9 @@
+{
+  "name": "MyOblivionMod",
+  "game": "oblivion",
+  "author": "",
+  "version": "0.1.0",
+  "description": "",
+  "plugin": "Data/MyOblivionMod.esp",
+  "masters": ["Oblivion.esm"]
+}

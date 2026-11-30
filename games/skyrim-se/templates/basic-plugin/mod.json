@@ -1,0 +1,9 @@
+{
+  "name": "MySkyrimSEMod",
+  "game": "skyrim-se",
+  "author": "",
+  "version": "0.1.0",
+  "description": "",
+  "plugin": "Data/MySkyrimSEMod.esp",
+  "masters": ["Skyrim.esm", "Update.esm"]
+}

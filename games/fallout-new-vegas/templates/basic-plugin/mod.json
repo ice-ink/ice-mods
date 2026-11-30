@@ -1,0 +1,10 @@
+{
+  "name": "MyFNVMod",
+  "game": "fallout-new-vegas",
+  "author": "",
+  "version": "0.1.0",
+  "description": "",
+  "plugin": "Data/MyFNVMod.esp",
+  "masters": ["FalloutNV.esm"],
+  "requires": []
+}

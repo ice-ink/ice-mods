@@ -1,0 +1,9 @@
+{
+  "name": "MyMorrowindMod",
+  "game": "morrowind",
+  "author": "",
+  "version": "0.1.0",
+  "description": "",
+  "plugin": "Data/MyMorrowindMod.esp",
+  "masters": ["Morrowind.esm"]
+}
