@@ -38,6 +38,10 @@ Put loose files under `Data/` using Morrowind paths (case-insensitive on Windows
 - `Sounds/` — audio
 - Script source is managed in the Construction Set and stored in the plugin
 
-## 5. Deploy and verify
+## 5. Optional: MWSE-Lua
 
-Point MO2 at this mod folder (or copy `Data/*` into an MO2 mod / game `Data`), enable the `.esp`, launch, and spot-check with the console. See the [game README](../README.md).
+If the mod needs Lua events or MWSE APIs, follow [script-extender.md](script-extender.md) and add `Data Files/MWSE/mods/<author>/<mod>/main.lua` (or the MO2-equivalent `MWSE/...` layout). List MWSE-Lua in `mod.json` requirements.
+
+## 6. Deploy and verify
+
+Point MO2 at this mod folder (or copy `Data/*` into an MO2 mod / game `Data`), enable the `.esp`, launch through MWSE when required, and spot-check with the console / `mwse.log`. See the [game README](../README.md).

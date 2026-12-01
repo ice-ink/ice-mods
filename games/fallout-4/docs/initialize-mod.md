@@ -41,6 +41,10 @@ Data/
   F4SE/Plugins/     # only if shipping F4SE plugins
 ```
 
-## 5. Deploy and verify
+## 5. Optional: F4SE
 
-MO2/Vortex → enable → F4SE launch → console checks. See [../README.md](../README.md).
+If you need F4SE natives or a native plugin, follow [script-extender.md](script-extender.md). List F4SE (and address/plugin deps) in `mod.json`.
+
+## 6. Deploy and verify
+
+MO2/Vortex → enable → `f4se_loader.exe` → console checks. See [../README.md](../README.md).

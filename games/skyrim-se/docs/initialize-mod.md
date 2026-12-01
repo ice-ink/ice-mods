@@ -39,6 +39,10 @@ Data/
   SKSE/Plugins/     # only if you ship SKSE plugins
 ```
 
-## 5. Deploy and verify
+## 5. Optional: SKSE64
 
-MO2/Vortex → enable → SKSE64 launch → console checks. See [../README.md](../README.md).
+If you need SKSE natives or a native plugin, follow [script-extender.md](script-extender.md). Require SKSE64 (and Address Library when shipping/requiring DLLs) in `mod.json`.
+
+## 6. Deploy and verify
+
+MO2/Vortex → enable → `skse64_loader.exe` → console checks. See [../README.md](../README.md).

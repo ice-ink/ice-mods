@@ -19,6 +19,10 @@ Install the New Vegas GECK. Prefer launching GECK, xNVSE, and the game through M
 
 See [docs/initialize-mod.md](docs/initialize-mod.md). Copy the template; create the `.esp` in GECK or FNVEdit.
 
+## Script extender (xNVSE)
+
+For xNVSE script APIs, events, and `Data/NVSE/Plugins` (including JIP LN and similar), see [docs/script-extender.md](docs/script-extender.md). Launch with `nvse_loader.exe` for all NVSE-dependent testing.
+
 ## Develop
 
 - Keep sources in `mods/<mod-name>/Data/`.

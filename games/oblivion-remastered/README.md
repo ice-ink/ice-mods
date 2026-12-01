@@ -21,6 +21,10 @@ Confirm current install paths and supported mod types for your game build before
 
 See [docs/initialize-mod.md](docs/initialize-mod.md). Start from `templates/basic-plugin`, document the target patch/version in `mod.json`, and use the remaster’s supported packaging layout (plugin + assets, or UE content packs — whichever applies to your mod type).
 
+## Script extenders
+
+Classic **OBSE does not apply**. See [docs/script-extender.md](docs/script-extender.md) for remaster runtime options and how to document community injectors / UE-oriented approaches. Keep OBSE projects under [oblivion](../oblivion).
+
 ## Develop
 
 - Keep remaster projects under `mods/<mod-name>/` separate from classic Oblivion mods.

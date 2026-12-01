@@ -38,6 +38,10 @@ Data/
   NVSE/Plugins/     # only if shipping NVSE plugins
 ```
 
-## 5. Deploy and verify
+## 5. Optional: xNVSE
 
-MO2 → enable → xNVSE launch → console checks. See [../README.md](../README.md).
+If you need NVSE/JIP/etc. APIs or ship an NVSE DLL, follow [script-extender.md](script-extender.md). Put extender plugin names in `mod.json` `requires`.
+
+## 6. Deploy and verify
+
+MO2 → enable → `nvse_loader.exe` → console checks. See [../README.md](../README.md).

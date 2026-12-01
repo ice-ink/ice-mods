@@ -8,10 +8,11 @@ Each supported game/edition lives under `games/<game-id>/` with the same shape:
 |------|------|
 | `README.md` | Prerequisites, develop, test, and run overview |
 | `docs/initialize-mod.md` | Step-by-step for creating a new mod project |
+| `docs/script-extender.md` | Script extender install + how to author SE/Lua/native mods |
 | `templates/basic-plugin/` | Copy-paste starter skeleton |
 | `mods/` | Your actual mod projects |
 
-Root `README.md` is the index. Shared rules live here in `docs/`.
+Root `README.md` is the index. Shared rules live here in `docs/`. Script extender index: [script-extenders.md](script-extenders.md).
 
 ## Naming
 
@@ -52,9 +53,17 @@ mods/my-mod/
     Meshes/
     Textures/
     Scripts/
+    SKSE/Plugins/      # or NVSE/FOSE/OBSE/F4SE/MWSE — only if needed
 ```
 
 When deploying, the contents of `Data/` (plugin + assets) should land where the game expects them — usually as the root of an MO2 mod or inside `<Game>\Data\`.
+
+## Script extenders
+
+- Document extender requirements in `mod.json` / the mod README (`requires`: extender name + version, plus ecosystem plugins such as Address Library or JIP LN).
+- Test by launching the extender loader through MO2 (`skse64_loader.exe`, `nvse_loader.exe`, etc.), not the vanilla game exe.
+- Do not vendor extender redistributables unless their license allows it; tell users to install the matching extender themselves.
+- Per-game authoring steps: each `games/<game>/docs/script-extender.md`.
 
 ## Plugin types (quick reference)
 

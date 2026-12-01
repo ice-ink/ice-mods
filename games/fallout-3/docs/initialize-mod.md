@@ -37,6 +37,10 @@ Data/
   Scripts/
 ```
 
-## 5. Deploy and verify
+## 5. Optional: FOSE
 
-Deploy with MO2/Vortex, enable the plugin, launch (FOSE if needed). See [../README.md](../README.md).
+If you need FOSE functions or a FOSE DLL, follow [script-extender.md](script-extender.md) and list FOSE in `mod.json`.
+
+## 6. Deploy and verify
+
+Deploy with MO2/Vortex, enable the plugin, launch with `fose_loader.exe` if needed. See [../README.md](../README.md).

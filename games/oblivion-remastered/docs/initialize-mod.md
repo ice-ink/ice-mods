@@ -39,6 +39,10 @@ Edit `mods/<mod-name>/mod.json`:
 
 In the mod’s `README.md`, write exactly where files must land for your manager and game version (example: MO2 mod root → remaster `Paks` or `Data`). Update this when patches change paths.
 
-## 5. Deploy and verify
+## 5. Runtime / extender-like deps
+
+If you need behavior beyond data/assets, read [script-extender.md](script-extender.md). Do not copy classic OBSE into remaster profiles. Record any injector/UE runtime dependency versions in `mod.json`.
+
+## 6. Deploy and verify
 
 Enable in a remaster-only profile, launch, and verify. See [../README.md](../README.md). Re-run this init checklist after major game updates.

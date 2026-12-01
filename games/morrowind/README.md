@@ -20,6 +20,10 @@ Install the Construction Set so it can find your Morrowind install. Prefer launc
 
 See [docs/initialize-mod.md](docs/initialize-mod.md). Short version: copy `templates/basic-plugin` into `mods/<mod-name>`, fill in `mod.json`, create the `.esp` in the Construction Set or TES3Edit.
 
+## Script extender (MWSE-Lua)
+
+For Lua event hooks, UI, and logic beyond Construction Set scripting, see [docs/script-extender.md](docs/script-extender.md). Launch through MGE XE / MWSE when testing MWSE mods; ship `MWSE/mods/.../main.lua` alongside any `.esp` you need.
+
 ## Develop
 
 - Keep sources under `mods/<mod-name>/Data/` (plugin + `Meshes`, `Textures`, `Icons`, `Sounds`, `Scripts` as needed).

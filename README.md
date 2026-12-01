@@ -15,6 +15,8 @@ games/<game>/
 
 See [docs/conventions.md](docs/conventions.md) for naming, git rules, and develop-vs-deploy workflow.
 
+Script extenders (MWSE, OBSE, SKSE/SKSE64, FOSE, xNVSE, F4SE): [docs/script-extenders.md](docs/script-extenders.md).
+
 ## Games
 
 | Folder | Game |
@@ -33,4 +35,5 @@ See [docs/conventions.md](docs/conventions.md) for naming, git rules, and develo
 1. Open the game folder for the title you are modding.
 2. Follow that folder’s `README.md` for tools and prerequisites.
 3. Create a project with `docs/initialize-mod.md` (copy from `templates/basic-plugin`).
-4. Build the plugin in the official editor or xEdit, deploy via MO2/Vortex, test in-game.
+4. If you need runtime APIs beyond vanilla scripting, follow that game’s `docs/script-extender.md`.
+5. Build the plugin in the official editor or xEdit, deploy via MO2/Vortex, launch through the script extender when required, and test in-game.

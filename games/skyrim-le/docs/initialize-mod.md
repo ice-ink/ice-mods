@@ -37,6 +37,10 @@ Data/
     Source/          # .psc
 ```
 
-## 5. Deploy and verify
+## 5. Optional: SKSE
 
-Deploy via MO2, enable plugin, launch with SKSE if required. See [../README.md](../README.md).
+If Papyrus needs SKSE natives or you ship a SKSE DLL, follow [script-extender.md](script-extender.md). Put SKSE script stubs on the compiler path; list SKSE in `mod.json`.
+
+## 6. Deploy and verify
+
+Deploy via MO2, enable plugin, launch with `skse_loader.exe` if required. See [../README.md](../README.md).

@@ -21,6 +21,10 @@ Install the LE Creation Kit for the 2011 Skyrim install. Launch CK and the game 
 
 See [docs/initialize-mod.md](docs/initialize-mod.md). Copy the template, create `YourMod.esp` in the Creation Kit or TES5Edit.
 
+## Script extender (SKSE)
+
+For SKSE Papyrus natives and `Data/SKSE/Plugins` DLLs, see [docs/script-extender.md](docs/script-extender.md). Launch with `skse_loader.exe` when testing SKSE mods (LE only — not SKSE64).
+
 ## Develop
 
 - Sources live in `mods/<mod-name>/Data/` with the `.esp` at the Data root.

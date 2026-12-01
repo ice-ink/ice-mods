@@ -19,6 +19,10 @@ Install GECK for Fallout 3. Many modern setups use FOSE + a mod manager; launch 
 
 See [docs/initialize-mod.md](docs/initialize-mod.md). Copy `templates/basic-plugin` into `mods/<mod-name>`, create the `.esp` in GECK or FO3Edit.
 
+## Script extender (FOSE)
+
+For FOSE script functions and `Data/FOSE/Plugins` DLLs, see [docs/script-extender.md](docs/script-extender.md). Launch with `fose_loader.exe` when scripts call FOSE commands.
+
 ## Develop
 
 - Author under `mods/<mod-name>/Data/` with the plugin at the Data root.

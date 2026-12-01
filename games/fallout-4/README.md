@@ -19,6 +19,10 @@ Enable loose files if needed (`bInvalidateOlderFiles=1` in `Fallout4Custom.ini` 
 
 See [docs/initialize-mod.md](docs/initialize-mod.md). Copy the template; create `.esp` / `.esl` in the Creation Kit or FO4Edit.
 
+## Script extender (F4SE)
+
+For F4SE Papyrus natives and `Data/F4SE/Plugins` DLLs, see [docs/script-extender.md](docs/script-extender.md). Launch with `f4se_loader.exe`; update F4SE after every Fallout 4 patch.
+
 ## Develop
 
 - Project root: `mods/<mod-name>/Data/` with the plugin at the Data root.

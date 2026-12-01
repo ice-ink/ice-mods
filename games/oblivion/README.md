@@ -20,6 +20,10 @@ Install the Construction Set against your Oblivion directory. Prefer MO2 for iso
 
 See [docs/initialize-mod.md](docs/initialize-mod.md). Copy `templates/basic-plugin` → `mods/<mod-name>`, then create the `.esp` in the Construction Set or TES4Edit.
 
+## Script extender (OBSE)
+
+For OBSE script functions and native `Data/OBSE/Plugins` DLLs, see [docs/script-extender.md](docs/script-extender.md). Launch with `obse_loader.exe` whenever scripts call OBSE commands.
+
 ## Develop
 
 - Author under `mods/<mod-name>/Data/` with the plugin at the Data root.

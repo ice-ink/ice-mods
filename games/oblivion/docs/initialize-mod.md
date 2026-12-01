@@ -39,6 +39,10 @@ Data/
 
 Reference asset paths exactly as records expect (usually under `meshes\...` / `textures\...` relative to Data).
 
-## 5. Deploy and verify
+## 5. Optional: OBSE
 
-Deploy via MO2/Vortex, enable the plugin, launch, and console-check. See [../README.md](../README.md).
+If scripts need OBSE functions or you ship an OBSE DLL, follow [script-extender.md](script-extender.md). Record OBSE (and any OBSE plugin deps) in `mod.json`.
+
+## 6. Deploy and verify
+
+Deploy via MO2/Vortex, enable the plugin, launch through `obse_loader.exe` when required, and console-check. See [../README.md](../README.md).

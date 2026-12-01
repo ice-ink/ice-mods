@@ -21,6 +21,10 @@ After installing the CK, extract scripts (CK often needs `Scripts.zip` unpacked 
 
 See [docs/initialize-mod.md](docs/initialize-mod.md). Copy the template; create `.esp` / `.esl` in the Creation Kit or SSEEdit.
 
+## Script extender (SKSE64)
+
+For SKSE64 Papyrus natives, Address Library, and `Data/SKSE/Plugins` DLLs, see [docs/script-extender.md](docs/script-extender.md). Launch with `skse64_loader.exe`; update SKSE64 after every game patch.
+
 ## Develop
 
 - Keep project files under `mods/<mod-name>/Data/`.
